@@ -1,0 +1,29 @@
+server:
+  port: 8282
+
+spring:
+  application:
+    name: spring-openai-demo
+  ai:
+    #openai:
+     # api-key: asdjfdskfja
+    ollama:
+      base-url: http://localhost:11434/
+      chat:
+        options:
+          model: llama3
+  logging:
+    level:
+      org:
+        springframework:
+          ai:
+            chat:
+              client:
+                advisor: DEBUG
+  #google:
+   # genai:
+    #  base-url: https://generativelanguage.googleapis.com/v1beta2
+     # api-key: AIzaSyDLHjGCDg4uY-QNIi3xBCvKLV523shEl2E
+      #chat:
+       # options:
+        #  model: gemini-2.5-flash
